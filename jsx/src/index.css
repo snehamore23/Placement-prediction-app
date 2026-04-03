@@ -1,0 +1,8 @@
+@import './styles/index.css';
+@import './css/global.css';
+@import './css/navbar.css';
+@import './css/hero.css';
+@import './css/features.css';
+@import './css/prediction.css';
+@import './css/about.css';
+/* Additional global resets and base styles */
