@@ -1,0 +1,29 @@
+/* Hero section responsive styles */
+.hero-section { 
+  min-height: 100vh; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+  padding: 5rem 1rem; 
+  overflow: hidden; 
+}
+.hero-section h1 { 
+  font-size: clamp(2.5rem, 8vw, 4rem); 
+  background: linear-gradient(135deg, #fff 0%, #f0f0f0 100%); 
+  -webkit-background-clip: text; 
+  background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+}
+.hero-image-container img { 
+  max-width: 100%; 
+  height: auto; 
+  filter: drop-shadow(0 25px 25px rgb(0 0 0 / 0.15)); 
+}
+@media (max-width: 768px) { 
+  .hero-section { 
+    flex-direction: column; 
+    text-align: center; 
+    padding: 4rem 1rem 2rem; 
+  }
+}

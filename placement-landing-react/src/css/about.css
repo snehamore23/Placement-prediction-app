@@ -1,0 +1,4 @@
+/* About page */
+.about { padding: 6rem 1rem; background: linear-gradient(to bottom, #f8fafc, #e2e8f0); }
+.about h1 { font-size: clamp(2.5rem, 6vw, 4rem); }
+@media (max-width: 768px) { .about { padding: 4rem 1rem; } }

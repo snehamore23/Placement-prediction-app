@@ -1,0 +1,23 @@
+/* Prediction form */
+.prediction { 
+  padding: 6rem 1rem; 
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%); 
+}
+.prediction form input { 
+  padding: 1rem; 
+  border: 2px solid #e5e7eb; 
+  border-radius: 12px; 
+  font-size: 1.1rem; 
+  transition: border-color 0.3s, box-shadow 0.3s; 
+}
+.prediction form input:focus { 
+  border-color: #3b82f6; 
+  box-shadow: 0 0 0 3px rgb(59 130 246 / 0.1); 
+  outline: none; 
+}
+.result-display { 
+  background: linear-gradient(135deg, #dcfce7 0%, #f0fdf4 100%); 
+  border-radius: 16px; 
+  padding: 1.5rem; 
+  border-left: 4px solid #10b981; 
+}
